@@ -1,0 +1,17 @@
+{
+  "name": "tls-alpn-negotiate-utils",
+  "version": "0.1.0",
+  "description": "Picks the shared ALPN protocol from client options and server preference.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
