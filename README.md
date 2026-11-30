@@ -37,3 +37,10 @@ If both sides offer no common protocol, `negotiate` returns `null`. That is a no
 valid outcome — the caller decides whether to close the connection or fall back. The
 function does not throw in that case, and it does not fall back to a default protocol
 on its own.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
